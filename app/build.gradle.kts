@@ -6,9 +6,11 @@ plugins {
 }
 android {
     namespace = "ir.setarkhan.accounting"
-    compileSdk = 35
+    compileSdk = 36
     defaultConfig { applicationId = "ir.setarkhan.accounting"; minSdk = 26; targetSdk = 35; versionCode = 40; versionName = "0.40.0" }
     buildFeatures { compose = true }
+    compileOptions { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }
+    kotlinOptions { jvmTarget = "17" }
 }
 dependencies {
     val bom = platform("androidx.compose:compose-bom:2024.12.01")
