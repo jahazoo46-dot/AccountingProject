@@ -180,7 +180,7 @@ object DbProvider {
  }
  fun close() { synchronized(this) { instance?.close(); instance=null } }
 }
-object SeedData {
+internal object SeedData {
  suspend fun create(db:AppDb, role:ir.setarkhan.accounting.AppRole):Int {
   ir.setarkhan.accounting.AuthorizationService.requireAllowed(
    role, ir.setarkhan.accounting.ProtectedOperation.INITIALIZE_COMPLEX
